@@ -1,0 +1,4 @@
+interface:
+  display_name: "Photoshop 离线启动"
+  short_description: "在 Mac 上离线启动 Photoshop，让 PSD 和 PSB 双击即可打开"
+  default_prompt: "用 $photoshop-offline-macos 给我的 Photoshop 创建离线启动器，并设置双击 PSD、PSB 时默认使用它。"

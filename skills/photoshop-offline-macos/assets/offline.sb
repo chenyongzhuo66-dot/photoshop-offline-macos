@@ -1,0 +1,9 @@
+(version 1)
+(allow default)
+(deny network*)
+(deny mach-lookup
+  (global-name-regex #"^com[.]apple[.]locationd($|[.])")
+  (global-name "com.apple.StatusKit.local.client-com.apple.locationd")
+  (global-name-regex #"^com[.]apple[.]nsurlsessiond($|[.])"))
+(deny lsopen)
+(deny mach-lookup (global-name-regex #"^[Cc][Oo][Mm][.][Aa][Dd][Oo][Bb][Ee][.]"))
